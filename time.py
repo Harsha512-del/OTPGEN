@@ -21,8 +21,7 @@ class OTPM:
         self.cooldown = 30
 
         # 🔑 Replace with your Fast2SMS API key
-        self.API_KEY = "JPUwQOm9ASjKu1ygHaNTFq2BfCZ65EYtnXDc3peWk0io4lIv7dkhPHxg28VsQqLGNF5Y6W4yjwrCamTB"
-
+        self.API_KEY = ""
     def generate_otp(self):
         return str(random.randint(100000, 999999))
 
